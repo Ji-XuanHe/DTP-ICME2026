@@ -255,12 +255,16 @@ When `--save-branches` is enabled, the script also exports:
 If you find this repository useful, please cite our ICME 2026 paper. The final BibTeX entry can be updated after the official publication metadata becomes available.
 
 ```bibtex
-@article{he2026dual,
-  title={Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution},
+@INPROCEEDINGS{11791900,
   author={He, Ji-Xuan and Zhao, Jia-Cheng and Cui, Feng-Qi and Huang, Jinyang and Liu, Yang and Zhao, Sirui and Li, Meng and Liu, Zhi},
-  journal={arXiv preprint arXiv:2603.27301},
-  year={2026}
-}
+  booktitle={2026 IEEE International Conference on Multimedia and Expo (ICME)}, 
+  title={Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-6},
+  keywords={Modeling;Lighting;Frequency;Superresolution;Modules (abstract algebra);Degradation;Printing;Design methodology;High frequency;Interference;Low-light super-resolution;dual-path learning},
+  doi={10.1109/ICME66108.2026.11791900}}
 ```
 
 ## :mailbox: Contact
