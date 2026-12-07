@@ -20,7 +20,7 @@ Ji-Xuan He<sup>1,&dagger;</sup>, Jia-Cheng Zhao<sup>1,&dagger;</sup>, Feng-Qi Cu
 
 <sup>&dagger;</sup>Equal contribution. <sup>&#42;</sup>Corresponding authors.
 
-[ArXiv Paper](https://arxiv.org/abs/2603.27301) | [Dataset Page](https://vap.aau.dk/rellisur/) | [Dataset Download](https://doi.org/10.5281/zenodo.5234969)
+[IEEE Paper](https://doi.org/10.1109/ICME66108.2026.11791900) | [ArXiv Paper](https://arxiv.org/abs/2603.27301) | [Dataset Page](https://vap.aau.dk/rellisur/) | [Dataset Download](https://doi.org/10.5281/zenodo.5234969)
 
 [News](#news) | [Overview](#overview) | [Framework](#framework) | [Installation](#installation) | [Training](#training) | [Inference](#inference) | [Citation](#citation)
 
@@ -33,7 +33,7 @@ Ji-Xuan He<sup>1,&dagger;</sup>, Jia-Cheng Zhao<sup>1,&dagger;</sup>, Feng-Qi Cu
 - [x] **DTP has been accepted by IEEE ICME 2026.**
 - [x] Core training and inference code has been released.
 - [x] This repository has been cleaned for public open-source release.
-- [ ] Paper link / project page can be added after the public paper release.
+- [x] The paper is published in the [IEEE ICME 2026 proceedings](https://doi.org/10.1109/ICME66108.2026.11791900).
 - [ ] Pretrained weights are not included in the current public version.
 
 <a id="overview"></a>
@@ -252,7 +252,7 @@ When `--save-branches` is enabled, the script also exports:
 
 ## :books: Citation
 
-If you find this repository useful, please cite our ICME 2026 paper. The final BibTeX entry can be updated after the official publication metadata becomes available.
+If you find this repository useful, please cite our ICME 2026 paper using the official publication metadata below.
 
 ```bibtex
 @INPROCEEDINGS{11791900,
@@ -260,8 +260,6 @@ If you find this repository useful, please cite our ICME 2026 paper. The final B
   booktitle={2026 IEEE International Conference on Multimedia and Expo (ICME)}, 
   title={Dual-Path Learning based on Frequency Structural Decoupling and Regional-Aware Fusion for Low-Light Image Super-Resolution}, 
   year={2026},
-  volume={},
-  number={},
   pages={1-6},
   keywords={Modeling;Lighting;Frequency;Superresolution;Modules (abstract algebra);Degradation;Printing;Design methodology;High frequency;Interference;Low-light super-resolution;dual-path learning},
   doi={10.1109/ICME66108.2026.11791900}}
